@@ -1,0 +1,59 @@
+.content {
+    display: flex;
+    justify-content: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: xx-large;
+}
+
+.inputField {
+    display: flex;
+    justify-content: center;
+    height: 3em;
+}
+
+.input-text {
+    width: 40em;
+    font-size: 100%;
+}
+
+.add-button {
+    margin-left: .5em;
+    width: 3em;
+    font-size: 1.5em;
+}
+
+.todo-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3em;
+}
+
+.check{
+    min-width: 2em;
+    height: 2em;
+    accent-color: green;
+}
+
+
+.todo-item {
+    border-bottom: 1px solid black;
+    width: 60em;
+    cursor: default;
+    /* min-height: 1.5em; */
+    
+}
+
+.trashcan {
+    background-color: unset;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.trashcan:hover{
+    background-color: rgb(233, 233, 233);
+}
+
+.trash-icon{
+    height:2em;
+}
