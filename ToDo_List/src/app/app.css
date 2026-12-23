@@ -1,8 +1,14 @@
+main {
+    position: fixed;
+    inset: 0;
+}
+
 .content {
     display: flex;
     justify-content: center;
-    font-family: 'Times New Roman', Times, serif;
+    font-family: "Sofia", sans-serif;
     font-size: xx-large;
+    font-weight: lighter;
 }
 
 .inputField {
@@ -25,7 +31,7 @@
 .todo-box {
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: baseline;
     margin-top: 3em;
 }
 
@@ -33,27 +39,34 @@
     min-width: 2em;
     height: 2em;
     accent-color: green;
+    position:relative;
+    top: .5em;
 }
 
+.check:checked ~.todo-item {
+    text-decoration: line-through;
+}
 
 .todo-item {
     border-bottom: 1px solid black;
-    width: 60em;
+    width: 62em;
     cursor: default;
-    /* min-height: 1.5em; */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
     
 }
 
 .trashcan {
-    background-color: unset;
-    border: 1px solid black;
+    margin-left: .4em;
+    background-color: #f97474;
+    border: 1px solid #f97474;
     border-radius: 5px;
+    color: white;
+    width: 3em
 }
 
 .trashcan:hover{
-    background-color: rgb(233, 233, 233);
-}
-
-.trash-icon{
-    height:2em;
+    background-color: red;
+    border: 1px solid red;
 }
